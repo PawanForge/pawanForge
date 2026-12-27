@@ -1,4 +1,3 @@
-
 <div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:080D1B,50:172554,100:0891B2&text=Pawan%20Kumar%20Yadav&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=FULL%20STACK%20DEVELOPER&descSize=17&descColor=67E8F9&descAlignY=60" />
@@ -67,10 +66,10 @@
 </td>
 <td width="50%" align="center">
 
-### DSA with Java
+### Python
 
-<a href="https://github.com/PawanForge/DSA-JAVA">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=PawanForge&repo=DSA-JAVA&theme=tokyonight&hide_border=true" />
+<a href="https://github.com/PawanForge/Python">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=PawanForge&repo=Python&theme=tokyonight&hide_border=true" />
 </a>
 
 </td>
