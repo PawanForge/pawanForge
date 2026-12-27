@@ -6,10 +6,10 @@
 <br/>
 
 <a href="https://github.com/PawanForge">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 <a href="https://github.com/PawanForge?tab=repositories">
-<img src="https://img.shields.io/badge/Projects-0891B2?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/PROJECTS-0891B2?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 <br/><br/>
@@ -20,7 +20,7 @@
 
 ---
 
-<h2 align="center">⚡ TECHNOLOGIES</h2>
+<h2 align="center">⚡ TECH STACK</h2>
 
 <div align="center">
 
@@ -36,56 +36,58 @@
 
 <h2 align="center">🚀 FEATURED PROJECTS</h2>
 
-<div align="center">
-
 <table>
 <tr>
 <td width="50%" align="center">
 
 <a href="https://github.com/PawanForge/Backend-workspace">
-<img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=PawanForge&repo=Backend-workspace&theme=tokyonight&hide_border=true" />
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=PawanForge&repo=Backend-workspace&theme=tokyonight&hide_border=true" width="100%" />
 </a>
 
 </td>
 <td width="50%" align="center">
 
 <a href="https://github.com/PawanForge/frontend-workspace">
-<img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=PawanForge&repo=frontend-workspace&theme=tokyonight&hide_border=true" />
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=PawanForge&repo=frontend-workspace&theme=tokyonight&hide_border=true" width="100%" />
 </a>
 
 </td>
 </tr>
+
 <tr>
 <td width="50%" align="center">
 
 <a href="https://github.com/PawanForge/frontend-project">
-<img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=PawanForge&repo=frontend-project&theme=tokyonight&hide_border=true" />
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=PawanForge&repo=frontend-project&theme=tokyonight&hide_border=true" width="100%" />
 </a>
 
 </td>
 <td width="50%" align="center">
 
 <a href="https://github.com/PawanForge/Python">
-<img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=PawanForge&repo=Python&theme=tokyonight&hide_border=true" />
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=PawanForge&repo=Python&theme=tokyonight&hide_border=true" width="100%" />
 </a>
 
 </td>
 </tr>
+
 <tr>
 <td colspan="2" align="center">
 
 <a href="https://github.com/PawanForge/tailwind-css">
-<img width="50%" src="https://github-readme-stats.vercel.app/api/pin/?username=PawanForge&repo=tailwind-css&theme=tokyonight&hide_border=true" />
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=PawanForge&repo=tailwind-css&theme=tokyonight&hide_border=true" width="49%" />
 </a>
 
 </td>
 </tr>
 </table>
 
+<div align="center">
+
 <br/>
 
 <a href="https://github.com/PawanForge?tab=repositories">
-<img src="https://img.shields.io/badge/VIEW_ALL_REPOSITORIES-1D4ED8?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/VIEW_ALL_PROJECTS-1D4ED8?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </div>
@@ -112,7 +114,7 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:0891B2,50:172554,100:080D1B" />
 
-**LEARN • BUILD • DEBUG • IMPROVE**
+### LEARN • BUILD • DEBUG • IMPROVE
 
 <a href="https://github.com/PawanForge">
 <img src="https://img.shields.io/badge/LET'S_CONNECT-181717?style=for-the-badge&logo=github&logoColor=white"/>
